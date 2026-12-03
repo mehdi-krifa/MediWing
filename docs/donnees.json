@@ -1,0 +1,565 @@
+{
+ "maj": "2026-11-27T15:28:18.080Z",
+ "etapes": [
+  {
+   "detail": "Pour fixer les pieds. À demander au prof ou à l'atelier.",
+   "kind": "besoin",
+   "ordre": 1,
+   "partie": "chassis",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "16 vis M2 × 8 BTR",
+   "_id": "b-1"
+  },
+  {
+   "detail": "Commandé par le prof.",
+   "kind": "besoin",
+   "ordre": 2,
+   "partie": "vol",
+   "seance": "interne",
+   "statut": "en_cours",
+   "titre": "GPS BN-880",
+   "_id": "b-2"
+  },
+  {
+   "detail": "",
+   "kind": "besoin",
+   "ordre": 3,
+   "partie": "electronique",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "Arduino Mega 2560 Pro",
+   "_id": "b-3"
+  },
+  {
+   "detail": "",
+   "kind": "besoin",
+   "ordre": 4,
+   "partie": "vol",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "GY-87 (centrale inertielle et baromètre)",
+   "_id": "b-4"
+  },
+  {
+   "detail": "",
+   "kind": "besoin",
+   "ordre": 5,
+   "partie": "electronique",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "2 LiPo 4S 1550 mAh et chargeur",
+   "_id": "b-5"
+  },
+  {
+   "detail": "",
+   "kind": "besoin",
+   "ordre": 6,
+   "partie": "vision",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "Raspberry Pi Zero 2 WH et caméra",
+   "_id": "b-6"
+  },
+  {
+   "detail": "",
+   "kind": "besoin",
+   "ordre": 7,
+   "partie": "electronique",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "Convertisseur de niveau 3,3 / 5 V",
+   "_id": "b-7"
+  },
+  {
+   "detail": "",
+   "kind": "besoin",
+   "ordre": 8,
+   "partie": "mission",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "Servo MG90S",
+   "_id": "b-8"
+  },
+  {
+   "detail": "Imprimés le 25/11 en PETG jaune, comme le TPU du châssis. 36 mm pour que la boîte ne touche pas le sol.",
+   "kind": "tache",
+   "maj": "2026-11-25T16:35:00Z",
+   "ordre": 1,
+   "partie": "impression",
+   "seance": "interne",
+   "statut": "fait",
+   "titre": "Imprimer les 4 pieds de 36 mm",
+   "_id": "i-1"
+  },
+  {
+   "detail": "Attend le servo MG90S pour caler l'encoche. Profondeur 80 → 70 mm pour passer entre les pieds.",
+   "kind": "tache",
+   "ordre": 2,
+   "partie": "impression",
+   "seance": "interne",
+   "statut": "bloque",
+   "titre": "Passer la boîte du colis en 120 × 70 mm",
+   "_id": "i-2"
+  },
+  {
+   "detail": "Possible : ESC et châssis reçus.",
+   "kind": "tache",
+   "ordre": 3,
+   "partie": "electronique",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "Poser l'ESC à blanc entre les plaques",
+   "_id": "i-3"
+  },
+  {
+   "detail": "Sans couper.",
+   "kind": "tache",
+   "ordre": 4,
+   "partie": "electronique",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "Amener les fils des moteurs vers M1 à M4",
+   "_id": "i-4"
+  },
+  {
+   "detail": "Obligatoire avant le premier vol.",
+   "kind": "tache",
+   "ordre": 5,
+   "partie": "vol",
+   "seance": "interne",
+   "statut": "a_faire",
+   "titre": "Passer l'examen A1/A3",
+   "_id": "i-5"
+  },
+  {
+   "detail": "Fait le 25/11 (CR S4, pied 30 mm, croquis).",
+   "kind": "tache",
+   "ordre": 6,
+   "partie": "docs",
+   "seance": "interne",
+   "statut": "fait",
+   "titre": "Copier les nouveaux fichiers sur le Mac",
+   "_id": "i-6"
+  },
+  {
+   "kind": "objectif",
+   "ordre": 0,
+   "seance": "S1",
+   "statut": "fait",
+   "titre": "Firmware et CAO des pièces",
+   "_id": "s1-0"
+  },
+  {
+   "detail": "Seul l'ESC HAKRC était arrivé.",
+   "kind": "tache",
+   "ordre": 1,
+   "partie": "electronique",
+   "seance": "S1",
+   "statut": "fait",
+   "titre": "Inventaire du matériel",
+   "_id": "s1-1"
+  },
+  {
+   "detail": "QUADX, MPU-6050, BMP180, GPS, PPM.",
+   "kind": "tache",
+   "ordre": 2,
+   "partie": "vol",
+   "seance": "S1",
+   "statut": "fait",
+   "titre": "Configurer MultiWii 2.4",
+   "_id": "s1-2"
+  },
+  {
+   "detail": "Compilé, pas encore testé sur le matériel.",
+   "kind": "tache",
+   "ordre": 3,
+   "partie": "vol",
+   "seance": "S1",
+   "statut": "fait",
+   "titre": "Ajouter le pilote de boussole QMC5883L",
+   "_id": "s1-3"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 4,
+   "partie": "impression",
+   "seance": "S1",
+   "statut": "fait",
+   "titre": "Modéliser boîte, couvercle, support GPS, équerre caméra et pieds",
+   "_id": "s1-4"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 5,
+   "partie": "docs",
+   "seance": "S1",
+   "statut": "fait",
+   "titre": "Créer le dépôt GitHub et rendre le CR S1",
+   "_id": "s1-5"
+  },
+  {
+   "kind": "objectif",
+   "ordre": 0,
+   "seance": "S2",
+   "statut": "fait",
+   "titre": "Soudures de l'ESC et firmware sur la Mega",
+   "_id": "s2-0"
+  },
+  {
+   "detail": "Validé par M. Masson.",
+   "kind": "tache",
+   "ordre": 1,
+   "partie": "electronique",
+   "seance": "S2",
+   "statut": "fait",
+   "titre": "Souder la XT60 et le condensateur 1000 µF sur l'ESC",
+   "_id": "s2-1"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 2,
+   "partie": "vol",
+   "seance": "S2",
+   "statut": "fait",
+   "titre": "Téléverser le firmware sur une Mega de la salle",
+   "_id": "s2-2"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 3,
+   "partie": "vision",
+   "seance": "S2",
+   "statut": "fait",
+   "titre": "Détecter un marqueur ArUco à la webcam sur PC",
+   "_id": "s2-3"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 4,
+   "partie": "docs",
+   "seance": "S2",
+   "statut": "fait",
+   "titre": "Rendre le CR S2",
+   "_id": "s2-4"
+  },
+  {
+   "kind": "objectif",
+   "ordre": 0,
+   "seance": "S3",
+   "statut": "fait",
+   "titre": "Radio, contrôle de l'ESC et pesées",
+   "_id": "s3-0"
+  },
+  {
+   "detail": "Pas de court-circuit.",
+   "kind": "tache",
+   "ordre": 1,
+   "partie": "electronique",
+   "seance": "S3",
+   "statut": "fait",
+   "titre": "Contrôler l'ESC au multimètre",
+   "_id": "s3-1"
+  },
+  {
+   "detail": "4 voies de 1000 à 2000, broche 19.",
+   "kind": "tache",
+   "ordre": 2,
+   "partie": "vol",
+   "seance": "S3",
+   "statut": "fait",
+   "titre": "Lire la radio T8FB / R8EF en PPM sur la Mega",
+   "_id": "s3-2"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 3,
+   "partie": "chassis",
+   "seance": "S3",
+   "statut": "fait",
+   "titre": "Peser les composants reçus",
+   "_id": "s3-3"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "maj": "2026-11-25T13:29:52.344Z",
+   "ordre": 4,
+   "partie": "docs",
+   "seance": "S3",
+   "statut": "fait",
+   "titre": "Rendre le CR S3 en PDF",
+   "_id": "s3-4"
+  },
+  {
+   "kind": "objectif",
+   "ordre": 0,
+   "seance": "S4",
+   "statut": "fait",
+   "titre": "Châssis reçu, monté et motorisé",
+   "_id": "s4-0"
+  },
+  {
+   "detail": "9 × 9 mm.",
+   "kind": "tache",
+   "ordre": 1,
+   "partie": "chassis",
+   "seance": "S4",
+   "statut": "fait",
+   "titre": "Vérifier l'entraxe des trous moteur",
+   "_id": "s4-1"
+  },
+  {
+   "detail": "65 g, entraxes 95,3 × 106,5 mm.",
+   "kind": "tache",
+   "ordre": 2,
+   "partie": "chassis",
+   "seance": "S4",
+   "statut": "fait",
+   "titre": "Recevoir, monter et peser le châssis VX3.5",
+   "_id": "s4-2"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 3,
+   "partie": "chassis",
+   "seance": "S4",
+   "statut": "fait",
+   "titre": "Visser les 4 moteurs F2004",
+   "_id": "s4-3"
+  },
+  {
+   "detail": "Le v1 a raté sans supports.",
+   "kind": "tache",
+   "ordre": 4,
+   "partie": "impression",
+   "seance": "S4",
+   "statut": "fait",
+   "titre": "Concevoir le pied v2",
+   "_id": "s4-4"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 5,
+   "partie": "docs",
+   "seance": "S4",
+   "statut": "fait",
+   "titre": "Rendre le CR S4 en PDF",
+   "_id": "s4-5"
+  },
+  {
+   "kind": "objectif",
+   "ordre": 0,
+   "seance": "S5",
+   "statut": "a_faire",
+   "titre": "Électronique sur le châssis, moteurs testés",
+   "_id": "s5-0"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "maj": "2026-11-25T14:06:41.333Z",
+   "ordre": 1,
+   "partie": "electronique",
+   "seance": "S5",
+   "statut": "a_faire",
+   "titre": "Fixer l'ESC sur silentblocs entre les plaques",
+   "_id": "s5-1"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 2,
+   "partie": "electronique",
+   "seance": "S5",
+   "statut": "a_faire",
+   "titre": "Souder les 4 moteurs sur les pastilles M1 à M4",
+   "_id": "s5-2"
+  },
+  {
+   "detail": "Possible avec l'alim de labo du prof.",
+   "kind": "tache",
+   "ordre": 3,
+   "partie": "electronique",
+   "seance": "S5",
+   "statut": "a_faire",
+   "titre": "Contrôler l'UBEC 5 V au multimètre",
+   "_id": "s5-3"
+  },
+  {
+   "detail": "Possible avec la Mega de la salle et l'alim de labo. Ordre QUADX et sens de rotation.",
+   "kind": "tache",
+   "ordre": 4,
+   "partie": "vol",
+   "seance": "S5",
+   "statut": "a_faire",
+   "titre": "Faire tourner les moteurs sur l'alim de labo, sans hélices",
+   "_id": "s5-4"
+  },
+  {
+   "detail": "Attend les vis M2 × 8.",
+   "kind": "tache",
+   "ordre": 5,
+   "partie": "chassis",
+   "seance": "S5",
+   "statut": "bloque",
+   "titre": "Visser les pieds sous les moteurs",
+   "_id": "s5-5"
+  },
+  {
+   "detail": "Possible avec la Mega de la salle.",
+   "kind": "tache",
+   "maj": "2026-11-27T15:28:18.080Z",
+   "ordre": 6,
+   "partie": "electronique",
+   "seance": "S5",
+   "statut": "a_faire",
+   "titre": "Souder la barrette du VL53L1X et lire la hauteur",
+   "_id": "s5-6"
+  },
+  {
+   "detail": "Possible avec la Mega de la salle et le PC.",
+   "kind": "tache",
+   "ordre": 7,
+   "partie": "electronique",
+   "seance": "S5",
+   "statut": "a_faire",
+   "titre": "Tester la liaison entre les 2 HC-12",
+   "_id": "s5-7"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 8,
+   "partie": "docs",
+   "seance": "S5",
+   "statut": "a_rediger",
+   "titre": "Rendre le CR S5",
+   "_id": "s5-8"
+  },
+  {
+   "kind": "objectif",
+   "ordre": 0,
+   "seance": "S6",
+   "statut": "a_faire",
+   "titre": "Premier vol et vision",
+   "_id": "s6-0"
+  },
+  {
+   "detail": "Attend la Mega Pro, le GY-87 et le BN-880.",
+   "kind": "tache",
+   "ordre": 1,
+   "partie": "vol",
+   "seance": "S6",
+   "statut": "bloque",
+   "titre": "Monter Mega Pro, GY-87, R8EF et GPS, calibrer dans MultiWiiConf",
+   "_id": "s6-1"
+  },
+  {
+   "detail": "Attend le GY-87 et les LiPo : MultiWii ne s'arme pas sans capteurs.",
+   "kind": "tache",
+   "ordre": 2,
+   "partie": "vol",
+   "seance": "S6",
+   "statut": "bloque",
+   "titre": "Tester le failsafe radio, sans hélices",
+   "_id": "s6-2"
+  },
+  {
+   "detail": "Attend la Mega Pro, le GY-87 et les LiPo.",
+   "kind": "tache",
+   "ordre": 3,
+   "partie": "vol",
+   "seance": "S6",
+   "statut": "bloque",
+   "titre": "Premier vol stationnaire et réglage des PID",
+   "_id": "s6-3"
+  },
+  {
+   "detail": "Attend la Raspberry Pi et la caméra.",
+   "kind": "tache",
+   "ordre": 4,
+   "partie": "vision",
+   "seance": "S6",
+   "statut": "bloque",
+   "titre": "Détecter le marqueur ArUco en temps réel sur la Pi",
+   "_id": "s6-4"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 5,
+   "partie": "docs",
+   "seance": "S6",
+   "statut": "a_rediger",
+   "titre": "Rendre le CR S6",
+   "_id": "s6-5"
+  },
+  {
+   "kind": "objectif",
+   "ordre": 0,
+   "seance": "S7",
+   "statut": "a_faire",
+   "titre": "Atterrissage, largage et mission complète",
+   "_id": "s7-0"
+  },
+  {
+   "detail": "Attend la Pi, la caméra et la Mega Pro.",
+   "kind": "tache",
+   "ordre": 1,
+   "partie": "vision",
+   "seance": "S7",
+   "statut": "bloque",
+   "titre": "Atterrir en guidage sur le marqueur",
+   "_id": "s7-1"
+  },
+  {
+   "detail": "Attend le servo MG90S.",
+   "kind": "tache",
+   "ordre": 2,
+   "partie": "mission",
+   "seance": "S7",
+   "statut": "bloque",
+   "titre": "Larguer le colis avec le servo MG90S",
+   "_id": "s7-2"
+  },
+  {
+   "detail": "Attend la Mega Pro et le GY-87 : la télémétrie vient de MultiWii.",
+   "kind": "tache",
+   "ordre": 3,
+   "partie": "mission",
+   "seance": "S7",
+   "statut": "bloque",
+   "titre": "Envoyer la télémétrie par HC-12",
+   "_id": "s7-3"
+  },
+  {
+   "detail": "Attend toutes les pièces manquantes.",
+   "kind": "tache",
+   "ordre": 4,
+   "partie": "mission",
+   "seance": "S7",
+   "statut": "bloque",
+   "titre": "Mission complète avec la boîte de Doliprane",
+   "_id": "s7-4"
+  },
+  {
+   "detail": "",
+   "kind": "tache",
+   "ordre": 5,
+   "partie": "docs",
+   "seance": "S7",
+   "statut": "a_rediger",
+   "titre": "Rendre le CR S7 et le bilan",
+   "_id": "s7-5"
+  }
+ ]
+}
