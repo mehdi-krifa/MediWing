@@ -1,4 +1,73 @@
-# MediWing
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/mediwing-logo-sombre.png">
+    <img src="docs/logo/mediwing-logo-clair.png" alt="MediWing" width="360">
+  </picture>
+</p>
+
+<p align="center">
+  <b>An autonomous quadcopter that delivers a small emergency medical package and lands on a visual marker.</b><br>
+  Solo engineering project, Robotics and Autonomous Systems, Polytech Nice Sophia (2026–2027)
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-in%20development-orange" alt="Status: in development">
+  <img src="https://img.shields.io/badge/firmware-C%2B%2B%20%2F%20MultiWii-blue" alt="Firmware: C++ / MultiWii">
+  <img src="https://img.shields.io/badge/vision-Python%20%2F%20OpenCV%20ArUco-3776AB" alt="Vision: Python / OpenCV ArUco">
+  <img src="https://img.shields.io/badge/CAD-Fusion%20360-F37C20" alt="CAD: Fusion 360">
+</p>
+
+<p align="center">
+  <img src="docs/images/S1-cao-assemblage.jpg" alt="Full Fusion 360 model of the drone" width="49%">
+  <img src="docs/images/S2-aruco-webcam-v2.jpg" alt="Real-time ArUco marker detection" width="49%">
+</p>
+<p align="center"><sub>Left: full drone model in Fusion 360. Right: real-time ArUco marker detection used for precision landing.</sub></p>
+
+## Overview
+
+MediWing is a lightweight quadcopter designed to fly a small medical package (such as essential medication) to a GPS point, land precisely on an ArUco marker and release the package. I am designing and building it on my own, from component selection and mass budget to CAD, wiring, firmware and computer vision.
+
+| Design targets | Value |
+|---|---|
+| Take-off mass | ~500 g (estimated from component weighing) |
+| Flight time | ~5.5 min estimated, 4S 1550 mAh LiPo, 30% margin |
+| Mission | 1 km GPS round trip |
+| Landing accuracy | ±20 cm on the ArUco marker |
+
+*These are design targets; they will be replaced by measured values after flight tests.*
+
+## System architecture
+
+- **Flight controller:** Arduino Mega 2560 running MultiWii 2.4 (C++), with an inertial measurement unit and a magnetometer
+- **Companion computer:** Raspberry Pi Zero 2 W with a camera, running ArUco detection in Python (OpenCV) and sending commands over MSP
+- **Navigation:** GPS module and a VL53L1X distance sensor for the final approach
+- **Frame and propulsion:** 160 mm FlyFishRC Volador frame, four T-Motor F2004 motors, 3.5" tri-blade propellers, 4-in-1 ESC
+- **Payload:** 3D-printed box with a servo-driven release
+
+<p align="center">
+  <img src="docs/images/S2-circuit-electrique.jpg" alt="Full wiring diagram" width="80%">
+</p>
+
+## Progress
+
+- [x] Mass budget and flight time sizing
+- [x] Full CAD model and custom 3D-printed parts (landing legs, payload box, GPS, camera and ESC mounts)
+- [x] ESC soldering and wiring diagram
+- [x] MultiWii firmware configured and flashed
+- [x] ArUco marker detection on a webcam
+- [x] Frame, motors and ESC assembled
+- [ ] First stable hover
+- [ ] GPS waypoint mission
+- [ ] Vision-guided precision landing
+- [ ] Payload release and full mission
+
+## Skills involved
+
+Embedded C++ · Python · OpenCV · Fusion 360 · 3D printing (PETG, PLA) · soldering · sensor integration · system sizing
+
+---
+
+## 🇫🇷 Suivi du projet (Polytech Nice Sophia)
 
 Drone quadricoptère autonome qui livre un petit kit médical (une boîte de paracétamol) et se pose grâce à un marqueur visuel ArUco.
 
@@ -6,14 +75,14 @@ Projet de robotique expérimentale (RO3), Polytech Nice Sophia, Rob3, 2026-2027.
 Auteur : Mehdi Krifa (groupe 13).
 Outils utilisés : Claude Code (aide au code et à la rédaction).
 
-## Objectif
+### Objectif
 
 1. Voler de façon stable (Arduino Mega + MultiWii).
 2. Rejoindre un point par GPS.
 3. Se poser sur un marqueur ArUco (Raspberry Pi Zero 2 W + caméra).
 4. Larguer le colis (servo).
 
-## Organisation du dépôt
+### Organisation du dépôt
 
 | Dossier | Contenu |
 |---|---|
@@ -24,7 +93,7 @@ Outils utilisés : Claude Code (aide au code et à la rédaction).
 | [`materiel/`](materiel/) | Liste des composants et schémas de câblage |
 | [`docs/`](docs/) | Rapport bibliographique, documents, photos |
 
-## Séances
+### Séances
 
 | Séance | Date | Objectif | Compte rendu |
 |---|---|---|---|
