@@ -18,10 +18,9 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/S1-cao-assemblage.jpg" alt="Full Fusion 360 model of the drone" width="49%">
-  <img src="docs/images/aruco-detection.jpg" alt="Real-time ArUco marker detection" width="49%">
+  <img src="docs/images/progress/mediwing-hero.jpg" alt="MediWing frame with its four motors and propellers" width="75%">
 </p>
-<p align="center"><sub>Left: full drone model in Fusion 360. Right: real-time ArUco marker detection used for precision landing.</sub></p>
+<p align="center"><sub>MediWing on the bench: frame, four motors and propellers assembled (November 2026).</sub></p>
 
 ## Overview
 
@@ -36,6 +35,14 @@ MediWing is a lightweight quadcopter designed to fly a small medical package (su
 
 *These are design targets; they will be replaced by measured values after flight tests.*
 
+## Design and vision
+
+<p align="center">
+  <img src="docs/images/S1-cao-assemblage.jpg" alt="Full Fusion 360 model of the drone" width="49%">
+  <img src="docs/images/aruco-detection.jpg" alt="Real-time ArUco marker detection" width="49%">
+</p>
+<p align="center"><sub>Left: full drone model in Fusion 360. Right: real-time ArUco marker detection used for precision landing.</sub></p>
+
 ## System architecture
 
 - Flight controller: Arduino Mega 2560 running MultiWii 2.4 (C++), with an inertial measurement unit and a magnetometer
@@ -47,6 +54,21 @@ MediWing is a lightweight quadcopter designed to fly a small medical package (su
 <p align="center">
   <img src="docs/images/S2-circuit-electrique.jpg" alt="Full wiring diagram" width="80%">
 </p>
+
+## Build log
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/progress/1-esc-soldering.jpg" alt="XT60 lead and capacitor soldered to the ESC"><br><sub>XT60 lead and capacitor soldered to the 4-in-1 ESC (Nov 10)</sub></td>
+    <td align="center" width="33%"><img src="docs/images/progress/2-esc-checked.jpg" alt="ESC after the multimeter check"><br><sub>ESC finished and checked with a multimeter (Nov 17)</sub></td>
+    <td align="center" width="33%"><img src="docs/images/progress/3-frame-assembled.jpg" alt="Volador VX3.5 frame assembled"><br><sub>Volador VX3.5 frame assembled (Nov 24)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/progress/4-motor-spacing.jpg" alt="Measuring motor spacing with a caliper"><br><sub>Checking motor spacing with a caliper (Nov 24)</sub></td>
+    <td align="center"><img src="docs/images/progress/5-esc-on-frame.jpg" alt="ESC mounted on the frame, top view"><br><sub>ESC mounted on the frame with the four motors (Dec 5)</sub></td>
+    <td></td>
+  </tr>
+</table>
 
 ## Progress
 
