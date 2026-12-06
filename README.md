@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>An autonomous quadcopter that delivers a small emergency medical package and lands on a visual marker.</b><br>
+  An autonomous quadcopter that delivers a small emergency medical package and lands on a visual marker.<br>
   Solo engineering project, Robotics and Autonomous Systems, Polytech Nice Sophia (2026–2027)
 </p>
 
@@ -38,11 +38,11 @@ MediWing is a lightweight quadcopter designed to fly a small medical package (su
 
 ## System architecture
 
-- **Flight controller:** Arduino Mega 2560 running MultiWii 2.4 (C++), with an inertial measurement unit and a magnetometer
-- **Companion computer:** Raspberry Pi Zero 2 W with a camera, running ArUco detection in Python (OpenCV) and sending commands over MSP
-- **Navigation:** GPS module and a VL53L1X distance sensor for the final approach
-- **Frame and propulsion:** 160 mm FlyFishRC Volador frame, four T-Motor F2004 motors, 3.5" tri-blade propellers, 4-in-1 ESC
-- **Payload:** 3D-printed box with a servo-driven release
+- Flight controller: Arduino Mega 2560 running MultiWii 2.4 (C++), with an inertial measurement unit and a magnetometer
+- Companion computer: Raspberry Pi Zero 2 W with a camera, running ArUco detection in Python (OpenCV) and sending commands over MSP
+- Navigation: GPS module and a VL53L1X distance sensor for the final approach
+- Frame and propulsion: 160 mm FlyFishRC Volador frame, four T-Motor F2004 motors, 3.5" tri-blade propellers, 4-in-1 ESC
+- Payload: 3D-printed box with a servo-driven release
 
 <p align="center">
   <img src="docs/images/S2-circuit-electrique.jpg" alt="Full wiring diagram" width="80%">
