@@ -19,7 +19,7 @@
 
 <p align="center">
   <img src="docs/images/S1-cao-assemblage.jpg" alt="Full Fusion 360 model of the drone" width="49%">
-  <img src="docs/images/S2-aruco-webcam-v2.jpg" alt="Real-time ArUco marker detection" width="49%">
+  <img src="docs/images/aruco-detection.jpg" alt="Real-time ArUco marker detection" width="49%">
 </p>
 <p align="center"><sub>Left: full drone model in Fusion 360. Right: real-time ArUco marker detection used for precision landing.</sub></p>
 
