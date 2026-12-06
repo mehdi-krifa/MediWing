@@ -10,7 +10,7 @@ Pièces à imprimer en 3D (modélisées sous Fusion 360) :
 | Pied d'atterrissage (×4) | [`4_pied`](croquis/4_pied/4_pied.png) |
 | Support de l'ESC et du GY-87 (2 pièces) | [`5_support_esc`](croquis/5_support_esc/5_support_esc_coupe.png) |
 
-Les croquis 1 à 4 existent aussi en `.svg`. Le dossier `5_support_esc` contient la coupe cotée et les vues 3D (pièces seules, éclaté, montage).
+Le dossier `5_support_esc` contient la coupe cotée et les vues 3D (pièces seules, éclaté, montage).
 
 Fichiers d'impression (`stl/`) : boîte, couvercle, support GPS, équerre caméra et pied (×4 : trous à 9 mm, tube de 8 mm, hauteur 36 mm pour laisser passer la boîte du colis, patin conique). Les cotes du support GPS et de l'équerre caméra seront vérifiées sur le BN-880 et le châssis avant impression.
 
