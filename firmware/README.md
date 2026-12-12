@@ -40,6 +40,14 @@ Compilation vérifiée pour l'ATmega2560 (avr-gcc 7.3, cœur Arduino AVR) : 31 2
 
 `test_moteurs/test_moteurs.ino` vérifie chaque moteur sans MultiWii, **hélices retirées** : il arme les ESC à 1000 µs, puis dans le Moniteur série à 115200 bauds la touche 1, 2, 3 ou 4 fait tourner le moteur correspondant à 1100 µs et 0 arrête tout. Après le test, retéléverser `MultiWii.ino`.
 
+## Test du télémètre (`vl53l1x_test/`)
+
+`vl53l1x_test/vl53l1x_test.ino` lit le VL53L1X sur le bus I2C (SDA 20, SCL 21) avec la bibliothèque VL53L1X de Pololu, en mode longue distance, et affiche la distance en mm toutes les 50 ms dans le Moniteur série à 115200 bauds.
+
+## Test des HC-12 (`hc12_test/`)
+
+`hc12_test/hc12_test.ino` relie le Moniteur série (9600 bauds) au HC-12 branché sur Serial1 (TXD → 19, RXD → 18) : ce qui est tapé d'un côté s'affiche sur l'autre carte.
+
 ## Câblage prévu
 
 | Élément | Broche Mega |
