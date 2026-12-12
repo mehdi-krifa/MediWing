@@ -127,4 +127,4 @@ Outils utilisés : Claude Code (aide au code et à la rédaction).
 | S6 | 04/12/2026 (après-midi) | Conception du support de l'ESC en 2 pièces, reprise de la soudure XT60 | [S6 (PDF)](comptes-rendus/S6-KRIFA.pdf) |
 | S5 | 04/12/2026 | Détection du marqueur en temps réel | |
 | S6 | 04/12/2026 | Atterrissage guidé | |
-| S7 | 11/12/2026 | Mission complète | |
+| S7 | 11/12/2026 | Support de l'ESC corrigé, contrôle de l'UBEC, câblage du VL53L1X | [S7 (PDF)](comptes-rendus/S7-KRIFA.pdf) |
